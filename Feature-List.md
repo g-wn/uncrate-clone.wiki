@@ -1,20 +1,20 @@
 ## CART - MVP
 
-### CREATE:
+### C:
 
 - Start a new cart.
 - Add an item to the cart.
 
-### READ:
+### R:
 
 - Look at our cart.
 
-### UPDATE:
+### U:
 
 - Change the contents of the cart.
 - Change the quantity of the items in the cart.
 
-### DELETE:
+### D:
 
 - Remove an item from the cart.
 - If cart is empty, delete the cart.
