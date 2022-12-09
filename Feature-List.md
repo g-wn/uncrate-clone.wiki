@@ -46,27 +46,15 @@
 ### C:
 
 - Add an item to a users list of favorites. --> MVP CREATE
-- Create a note about a favorite item.
-- Create categories within favorites.
 
 ### R:
 
 - View a list of all favorited items. --> MVP READ
 - View one favorited item.
-- View favorites by category.
-
-### U:
-
-- Edit a favorite item note.
-- Edit categories within favorites.
 
 ### D:
 
 - Remove a favorited item. --> MVP DELETE
-- Remove a favorite item note.
-- Remove a category within favorites.
-
-
 
 ## SEARCH:
 
@@ -114,3 +102,4 @@
 ### ABOUT LINKS
 ### PURCHASE HISTORY
 ### EMAIL SIGNUP
+### FAVORITES CATEGORIES/NOTES
