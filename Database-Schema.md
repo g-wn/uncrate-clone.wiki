@@ -1,3 +1,4 @@
 ## Database Schema Design
 
-![reduncrate_db_schema](https://user-images.githubusercontent.com/98988710/206314775-0a3e3df8-3705-4ab8-95d6-d20f15a4f5b1.jpg)
+![reduncrate_schema](https://user-images.githubusercontent.com/98988710/206793880-ffa6b232-e9ed-4480-839d-e4ada8d3f3bc.jpg)
+
