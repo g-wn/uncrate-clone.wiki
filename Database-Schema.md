@@ -1,3 +1,3 @@
 ## Database Schema Design
 
-![reduncrate-dbdiagram](https://raw.githubusercontent.com/g-wn/uncrate-clone/main/documentation/reduncrate%20dbschema.png)
+![reduncrate_db_schema](https://user-images.githubusercontent.com/98988710/206314775-0a3e3df8-3705-4ab8-95d6-d20f15a4f5b1.jpg)
