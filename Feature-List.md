@@ -58,21 +58,6 @@
 
 - A logged in user who owns a product listing can delete any given image.
 
-## FAVORITES (Bonus Feature)
-
-### C:
-
-- Add an item to a users list of favorites. --> MVP CREATE
-
-### R:
-
-- View a list of all favorited items. --> MVP READ
-- View one favorited item.
-
-### D:
-
-- Remove a favorited item. --> MVP DELETE
-
 ## SEARCH (Core Feature):
 
 ### C:
@@ -90,6 +75,21 @@
 ### D:
 
 - A user can remove all or some search filters.
+
+## FAVORITES (Bonus Feature)
+
+### C:
+
+- Add an item to a users list of favorites. --> MVP CREATE
+
+### R:
+
+- View a list of all favorited items. --> MVP READ
+- View one favorited item.
+
+### D:
+
+- Remove a favorited item. --> MVP DELETE
 
 
 ## ACCESSIBILITY FEATURES (Bonus Feature):
