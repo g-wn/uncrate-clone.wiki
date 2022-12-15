@@ -1,4 +1,5 @@
-## CART (Core Feature)
+<details>
+<summary>CART (Core Feature)</summary>
 
 ### C:
 
@@ -18,8 +19,10 @@
 
 - Remove an item from the cart.
 - If cart is empty, delete the cart.
+</details>
 
-
+<details>
+<summary>PRODUCTS (Core Feature)</summary>
 ## PRODUCT POSTS (Core Feature)
 
 ### C:
@@ -39,8 +42,10 @@
 ### D:
 
 - A user can remove their own posted listing.
+</details>
 
-## PRODUCT IMAGES (Core Feature)
+<details>
+<summary>PRODUCT IMAGES (Core Feature)</summary>
 
 ### C:
 
@@ -57,8 +62,10 @@
 ### D:
 
 - A logged in user who owns a product listing can delete any given image.
+</details>
 
-## SEARCH (Core Feature):
+<details>
+<summary>SEARCH (Core Feature)</summary>
 
 ### C:
 
@@ -75,8 +82,10 @@
 ### D:
 
 - A user can remove all or some search filters.
+</details>
 
-## FAVORITES (Bonus Feature)
+<details>
+<summary>FAVORITES (Bonus Feature)</summary>
 
 ### C:
 
@@ -90,9 +99,10 @@
 ### D:
 
 - Remove a favorited item. --> MVP DELETE
+</details>
 
-
-## ACCESSIBILITY FEATURES (Bonus Feature):
+<details>
+<summary>ACCESSIBILITY FEATURES (Bonus Feature)</summary>
 
 ### C:
 
@@ -109,14 +119,17 @@
 ### D:
 
 - A user can remove the applied filter.
+</details>
 
 
 
+<details>
+<summary>ADDITIONAL / FUTURE BONUS FEATURES</summary>
 
-## ADDITIONAL / FUTURE BONUS FEATURES:
 
 ### PROFILE PAGE
 ### ABOUT LINKS
 ### PURCHASE HISTORY
 ### EMAIL NEWSLETTER SIGNUP
 ### FAVORITES CATEGORIES/NOTES
+</details>
