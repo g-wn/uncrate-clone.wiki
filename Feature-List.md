@@ -102,31 +102,10 @@
 </details>
 
 <details>
-<summary>ACCESSIBILITY FEATURES (Bonus Feature)</summary>
-
-### C:
-
-- A user can apply a filter.
-
-### R:
-
-- The page updates with the applied filter.
-
-### U:
-
-- A user can change the applied filter.
-
-### D:
-
-- A user can remove the applied filter.
-</details>
-
-
-
-<details>
 <summary>ADDITIONAL / FUTURE BONUS FEATURES</summary>
  <br/>
  <p>ABOUT LINKS</p>
+ <p>ACCESSIBILITY FEATURES</p>
  <p>PURCHASE HISTORY</p>
  <p>EMAIL NEWSLETTER SIGNUP</p>
  <p>FAVORITES CATEGORIES/NOTES</p>
