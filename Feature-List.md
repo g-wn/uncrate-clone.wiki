@@ -125,9 +125,7 @@
 
 <details>
 <summary>ADDITIONAL / FUTURE BONUS FEATURES</summary>
-
-
- <p>PROFILE PAGE</p>
+ <br/>
  <p>ABOUT LINKS</p>
  <p>PURCHASE HISTORY</p>
  <p>EMAIL NEWSLETTER SIGNUP</p>
