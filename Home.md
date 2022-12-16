@@ -1,4 +1,4 @@
-## Welcome to the python-group-project wiki!
+## Welcome to the Uncrate Wiki!
 
 [API Database Schema](https://github.com/g-wn/uncrate-clone/wiki/Database-Schema)
 
